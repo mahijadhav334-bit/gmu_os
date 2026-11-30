@@ -1,0 +1,15 @@
+# Temporary & Test files
+*.tmp
+*.log
+*.ppm
+*.bak
+test_out/
+
+# Compilers & Toolchain cache
+zig-x86_64-windows-*/
+zig-cache/
+.zig-cache/
+
+# OS artifacts
+Thumbs.db
+Desktop.ini

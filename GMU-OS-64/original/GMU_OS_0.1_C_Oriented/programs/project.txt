@@ -1,0 +1,32 @@
+========================================
+  GM UNIVERSITY, DAVANAGERE (2025-26)
+  DEPARTMENT OF COMPUTER SCIENCE & ENGG
+  UE25CS2304: OPERATING SYSTEM (PBL)
+========================================
+Project Name: GMU OS 0.1 Learning Edition
+Developer   : Mahi Jadhav
+USN         : U25E01CC022
+Section     : CSE-CC
+
+System Overview:
+- Target Arch : x86 16-Bit Real-Mode
+- Bootloader  : Custom 512-byte MBR Stage-1
+- Kernel      : Monolithic Real-Mode Kernel
+- Storage     : FAT12 1.44 MB Floppy Format
+- UI Mode     : 80x25 Color Text Interface
+- C-Bridge    : GCC -m16 C runtime bridge
+- Shell       : Interactive GMUOS-T3 Shell
+
+Commands to Try:
+- ABOUT    : Developer and university info
+- SYSINFO  : Hardware and system report
+- CPUMON   : Real-time CPU monitor & load stress tester
+- CURSOR   : Custom cursor shape & pointer applet
+- KEYBOARD : PC speaker music piano synthesizer
+- START    : Windows 95/98 Taskbar & Start Menu Desktop
+- HELP     : Full built-in command list
+- DIR / LS : Directory file list
+- EDIT     : Full screen text editor
+- CALC     : BASIC calculator app
+- PONG     : Retro arcade game
+========================================
