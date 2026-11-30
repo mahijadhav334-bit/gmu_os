@@ -35,13 +35,9 @@ if exist "%~dp0build\gmuos64-uefi.iso" (
     exit /b 1
 )
 
-echo [BOOT] Starting GMU OS 64 in QEMU (UEFI mode)...
+echo [BOOT] Starting GMU OS 64 in QEMU (UEFI mode with Audio)...
 echo.
-if "%1"=="audio" (
-    "%QEMU%" -drive if=pflash,format=raw,readonly=on,file="%EDK2%" -cdrom "%ISO%" -m 512M -audiodev dsound,id=snd0 -machine pc,pcspk-audiodev=snd0
-) else (
-    "%QEMU%" -drive if=pflash,format=raw,readonly=on,file="%EDK2%" -cdrom "%ISO%" -m 512M
-)
+"%QEMU%" -drive if=pflash,format=raw,readonly=on,file="%EDK2%" -cdrom "%ISO%" -m 512M -audiodev dsound,id=snd0,latency=50000 -machine pc,pcspk-audiodev=snd0
 
 echo.
 echo ========================================================

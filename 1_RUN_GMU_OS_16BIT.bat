@@ -39,13 +39,9 @@ if not exist "%FLP%" (
     exit /b 1
 )
 
-echo [BOOT] Starting GMU OS 0.1 in QEMU...
+echo [BOOT] Starting GMU OS 0.1 in QEMU (DirectSound PC Speaker Enabled)...
 echo.
-if "%1"=="audio" (
-    "%QEMU%" -m 16 -drive format=raw,file="%FLP%",if=floppy,index=0 -boot order=a -audiodev dsound,id=snd0 -machine pcspk-audiodev=snd0
-) else (
-    "%QEMU%" -m 16 -drive format=raw,file="%FLP%",if=floppy,index=0 -boot order=a
-)
+"%QEMU%" -m 16 -drive format=raw,file="%FLP%",if=floppy,index=0 -boot order=a -audiodev dsound,id=snd0,latency=50000 -machine pcspk-audiodev=snd0
 
 echo.
 echo ========================================================
